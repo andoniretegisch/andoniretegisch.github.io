@@ -1,0 +1,449 @@
+
+/* ==============================
+   GLOBAL SETTINGS
+================================= */
+
+:root {
+    --bg: #191b20;
+    --bg-secondary: #20232a;
+    --bg-hover: #272b33;
+
+    --text: #e5e7eb;
+    --text-secondary: #a1a7b3;
+    --text-muted: #777f8d;
+
+    --accent: #8ab4e8;
+    --accent-hover: #b1d0f5;
+
+    --border: #30343d;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Inter, -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", sans-serif;
+
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--text);
+
+    line-height: 1.75;
+    font-size: 15px;
+}
+
+/* ==============================
+   NAVIGATION
+================================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    background: rgba(25, 27, 32, 0.92);
+    backdrop-filter: blur(12px);
+
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    max-width: 1000px;
+    margin: auto;
+    padding: 17px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 17px;
+    font-weight: 650;
+    letter-spacing: -0.4px;
+
+    color: var(--text);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+/* ==============================
+   MAIN LAYOUT
+================================= */
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 30px;
+}
+
+section {
+    padding: 45px 0;
+    border-top: 1px solid var(--border);
+}
+
+section h2 {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+
+    color: var(--text);
+    margin-bottom: 22px;
+}
+
+p {
+    color: var(--text-secondary);
+}
+
+ul {
+    color: var(--text-secondary);
+    padding-left: 22px;
+}
+
+li {
+    padding-left: 5px;
+    margin-bottom: 7px;
+}
+
+/* ==============================
+   HERO / INTRODUCTION
+================================= */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+
+    padding: 75px 0 85px;
+    border-top: none;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero h1 {
+    font-size: 43px;
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+
+    font-weight: 700;
+    color: #f3f4f6;
+
+    margin: 0 0 12px;
+}
+
+.hero h2 {
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--accent);
+
+    margin: 0 0 22px;
+}
+
+.hero p {
+    max-width: 500px;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Profile picture */
+
+.hero-image img {
+    width: 185px;
+    height: 215px;
+
+    object-fit: cover;
+    border-radius: 12px;
+
+    border: 1px solid var(--border);
+}
+
+/* ==============================
+   SOCIAL LINKS
+================================= */
+
+.social-links {
+    display: flex;
+    gap: 22px;
+    margin-top: 28px;
+}
+
+.social-links a {
+    color: var(--accent);
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    transition: color 0.2s ease;
+}
+
+.social-links a:hover {
+    color: var(--accent-hover);
+}
+
+/* ==============================
+   PROJECTS
+================================= */
+
+.project {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    padding: 22px 25px;
+    margin-bottom: 18px;
+
+    transition: background 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.project:hover {
+    background: var(--bg-hover);
+    border-color: #444b58;
+}
+
+.project h3 {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--text);
+
+    margin: 0 0 8px;
+}
+
+.project p {
+    margin: 0 0 12px;
+}
+
+.project a {
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.project a:hover {
+    color: var(--accent-hover);
+}
+
+/* ==============================
+   PUBLICATIONS
+================================= */
+
+#publications li {
+    margin-bottom: 14px;
+    line-height: 1.7;
+}
+
+/* ==============================
+   GENERAL LINKS
+================================= */
+
+a {
+    transition: color 0.2s ease;
+}
+
+/* ==============================
+   FOOTER
+================================= */
+
+footer {
+    border-top: 1px solid var(--border);
+
+    text-align: center;
+    padding: 25px;
+
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+footer p {
+    color: var(--text-muted);
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 25px;
+
+        padding: 45px 0 55px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-image img {
+        width: 145px;
+        height: 165px;
+    }
+
+    section {
+        padding: 35px 0;
+    }
+}
+
+/* ==============================
+   HERO DETAILS
+================================= */
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 650;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+/* ==============================
+   RESEARCH GRID
+================================= */
+
+.research-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.research-item {
+    padding: 18px 20px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.research-item h3 {
+    font-size: 15px;
+    color: var(--text);
+    margin: 0 0 8px;
+}
+
+.research-item p {
+    font-size: 13px;
+    margin: 0;
+}
+
+/* ==============================
+   CURRENT ACTIVITIES
+================================= */
+
+.activity {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.activity-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 15px;
+}
+
+.activity h3 {
+    color: var(--text);
+    font-size: 16px;
+    margin: 0;
+}
+
+.activity-date {
+    color: var(--text-muted);
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.activity p {
+    margin: 10px 0;
+}
+
+.activity a {
+    color: var(--accent);
+    font-size: 13px;
+    text-decoration: none;
+}
+
+/* ==============================
+   PUBLICATIONS
+================================= */
+
+.publication {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.publication-title {
+    color: var(--text);
+    font-weight: 550;
+    margin: 0;
+}
+
+.publication-details {
+    color: var(--text-muted);
+    font-size: 13px;
+    margin: 4px 0 0;
+}
+
+/* ==============================
+   RESPONSIVE ADJUSTMENTS
+================================= */
+
+@media (max-width: 650px) {
+
+    .research-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .activity-heading {
+        flex-direction: column;
+        gap: 3px;
+    }
+}
